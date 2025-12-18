@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\c++ project\2nd year\rpg_indi\rpg_indi\build\CMakeFiles\13ed43ed1747f3f4eeb22421d3d7cc24\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A6FF74BF-7269-369F-97CB-A04426D80409}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
